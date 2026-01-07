@@ -1,0 +1,11 @@
+{
+  "name": "Action-Oriented Meeting",
+  "description": "Focuses on tasks, assignees, and specific deadlines.",
+  "sections": [
+    {
+      "title": "Action Items",
+      "instruction": "Extract all specific tasks, identify who is responsible and the deadline.",
+      "format": "list"
+    }
+  ]
+}

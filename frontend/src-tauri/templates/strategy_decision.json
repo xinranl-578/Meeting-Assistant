@@ -1,0 +1,16 @@
+{
+  "name": "Decision & Strategy",
+  "description": "Focuses on strategic debates, options considered, and final outcomes.",
+  "sections": [
+    {
+      "title": "Discussion Points",
+      "instruction": "Summarize the different viewpoints, strategic options, and arguments debated during the meeting.",
+      "format": "paragraph"
+    },
+    {
+      "title": "Final Decisions",
+      "instruction": "List all official decisions made, the rationale behind them, and any immediate implications.",
+      "format": "list"
+    }
+  ]
+}

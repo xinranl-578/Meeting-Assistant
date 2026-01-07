@@ -1,0 +1,16 @@
+{
+  "name": "Creative Brainstorming",
+  "description": "Captures raw ideas, creative suggestions, and thematic groupings.",
+  "sections": [
+    {
+      "title": "Ideation Pool",
+      "instruction": "Extract all creative ideas, suggestions, and inspirations mentioned, maintaining the raw essence of each.",
+      "format": "list"
+    },
+    {
+      "title": "Key Themes",
+      "instruction": "Identify recurring themes or logical categories that emerged from the brainstorming session.",
+      "format": "paragraph"
+    }
+  ]
+}

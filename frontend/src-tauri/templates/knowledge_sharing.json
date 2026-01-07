@@ -1,0 +1,16 @@
+{
+  "name": "Knowledge Sharing / Seminar",
+  "description": "Focuses on educational content, core concepts, and the Q&A session.",
+  "sections": [
+    {
+      "title": "Core Concepts",
+      "instruction": "Identify and explain the key technical or theoretical concepts presented during the session.",
+      "format": "list"
+    },
+    {
+      "title": "Questions & Answers",
+      "instruction": "Summarize the audience's questions and provide the detailed responses or clarifications given by the speaker.",
+      "format": "paragraph"
+    }
+  ]
+}
